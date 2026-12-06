@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android TV Leanback Launcher Banner (320x180dp) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Dark background -->
+    <path
+        android:fillColor="#0D0D12"
+        android:pathData="M0,0h320v180h-320z" />
+
+    <!-- Subtle ambient glow circle -->
+    <path
+        android:fillColor="#6C63FF"
+        android:fillAlpha="0.18"
+        android:pathData="M160,90 m-78,0 a78,78 0 1,0 156,0 a78,78 0 1,0 -156,0" />
+
+    <!-- Accent ring -->
+    <path
+        android:strokeColor="#6C63FF"
+        android:strokeAlpha="0.45"
+        android:strokeWidth="2"
+        android:pathData="M160,90 m-54,0 a54,54 0 1,0 108,0 a54,54 0 1,0 -108,0" />
+
+    <!-- Bulb icon -->
+    <path
+        android:fillColor="#6C63FF"
+        android:pathData="M160,46 C144,46 132,58 132,74 C132,85 139,94 148,99 L148,111 C148,114 150,116 153,116 L167,116 C170,116 172,114 172,111 L172,99 C181,94 188,85 188,74 C188,58 176,46 160,46Z" />
+
+    <!-- Bulb base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.9"
+        android:pathData="M153,118 L167,118 L167,123 C167,125 165,127 163,127 L157,127 C155,127 153,125 153,123Z" />
+
+    <!-- Screen sync waves left -->
+    <path
+        android:strokeColor="#9B8FFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M108,70 C102,78 102,90 108,98" />
+    <path
+        android:strokeColor="#9B8FFF"
+        android:strokeAlpha="0.6"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M96,62 C86,76 86,92 96,106" />
+
+    <!-- Screen sync waves right -->
+    <path
+        android:strokeColor="#9B8FFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M212,70 C218,78 218,90 212,98" />
+    <path
+        android:strokeColor="#9B8FFF"
+        android:strokeAlpha="0.6"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M224,62 C234,76 234,92 224,106" />
+</vector>

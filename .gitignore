@@ -1,0 +1,14 @@
+# Project exclude paths
+*.iml
+.gradle/
+/local.properties
+/.idea/
+/.kotlin/
+/build/
+/app/build/
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab

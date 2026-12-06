@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App launcher icon (simple lightbulb SVG) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background -->
+    <path
+        android:fillColor="#0D0D12"
+        android:pathData="M0,0h108v108h-108z"/>
+    <!-- Bulb body -->
+    <path
+        android:fillColor="#6C63FF"
+        android:pathData="M54,20 C40,20 30,30 30,44 C30,54 36,62 44,66 L44,76 C44,78 46,80 48,80 L60,80 C62,80 64,78 64,76 L64,66 C72,62 78,54 78,44 C78,30 68,20 54,20Z"/>
+    <!-- Filament glow -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.9"
+        android:pathData="M48,80 L60,80 L60,84 C60,85 59,86 58,86 L50,86 C49,86 48,85 48,84Z"/>
+    <!-- Base lines -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.5"
+        android:strokeWidth="2"
+        android:pathData="M49,86 L59,86"/>
+</vector>

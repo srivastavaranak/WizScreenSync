@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WiZ Screen Sync</string>
+    <string name="notification_channel_name">Screen Sync</string>
+    <string name="stop_sync">Stop Sync</string>
+</resources>

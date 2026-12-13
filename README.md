@@ -1,25 +1,57 @@
-# WiZ Screen Sync (Phone + Android TV / Google TV)
+<div align="center">
 
-Real-time screen color & brightness syncing for **Philips WiZ** smart bulbs over local Wi-Fi (UDP port `38899`) with zero cloud delay—built in Kotlin & Jetpack Compose with an adaptive **Liquid Glass** UI for both **Android phones** and **Android TV 9+ / Google TV**.
+# WiZ Screen Sync
 
-## Download Pre-Compiled APK
-- **[Download Latest Release (`WizScreenSync-PhoneAndGoogleTV.apk`)](https://github.com/srivastavaranak/WizScreenSync/releases/latest)** — works on both Android 9+ phones and Android TV / Google TV.
+**Real-time, zero-cloud-delay ambient lighting for Philips WiZ smart bulbs — natively on Android TV, Google TV, and Android Phones.**
+
+[![Latest Release](https://img.shields.io/github/v/release/srivastavaranak/WizScreenSync?style=for-the-badge&color=6C63FF)](https://github.com/srivastavaranak/WizScreenSync/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Android%209%2B%20%7C%20Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/srivastavaranak/WizScreenSync)
+[![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+
+[Download APK](https://github.com/srivastavaranak/WizScreenSync/releases/latest) · [Features](#features) · [How It Works](#how-it-works) · [Build from Source](#build-from-source)
+
+</div>
+
+---
+
+## Overview
+
+**WiZ Screen Sync** turns any Android TV, Google TV, or Android phone into a local **HDMI Sync Box alternative** for Philips WiZ bulbs. Using Android's `MediaProjection` API and fire-and-forget **UDP packets on port `38899`**, it extracts the dominant screen color in real time and drives your lights over local Wi-Fi with zero cloud latency.
 
 ## Features
-- **Local UDP Auto-Discovery & Control (`38899`)**: Scan your Wi-Fi network for WiZ bulbs or enter an IP manually, test with an R/G/B/White cycle, toggle power, or pick manual colors & brightness.
-- **Background Screen Capture (`MediaProjection` + Foreground Service)**: Captures at a lightweight 32×32 downscaled grid with low CPU/battery usage and a persistent notification with a **Stop Sync** action.
-- **Smart Color Engine**: Ignores black letterbox bars, boosts saturation in HSV space, and smoothly interpolates (lerp) RGB & dimming values.
-- **4 Sync Modes**: *Cinematic*, *Vibrant*, *Hyper*, and *Relax* + fine-tune sliders for Brightness Cap, Saturation Boost, and Smoothing Speed.
-- **Adaptive Phone & TV UI**:
-  - **Phone**: Single-column touch UI with dynamic Material You theming.
-  - **Android TV / Google TV**: 2-column Apple TV–style Liquid Glass dashboard, D-pad focus spring animations, Left/Right remote slider controls, and Leanback launcher banner.
 
-## Requirements
-- Android 9.0+ (API 28) — physical device or Android TV / Google TV
-- Android Studio Ladybug+ & JDK 17 to build from source
+| Feature | Details |
+| :--- | :--- |
+| **Zero-Delay Local UDP** | Communicates directly with WiZ bulbs on `255.255.255.255:38899` (`getPilot` / `setPilot`) — no cloud, no account, no bridge. |
+| **Adaptive Liquid Glass UI** | 2-column D-pad dashboard on **Android TV / Google TV** (with `LEANBACK_LAUNCHER` banner) and a portrait **Material You** UI on phones. |
+| **Smart Color Engine** | 32×32 downscaled capture, automatic black letterbox bar detection, HSV saturation boost, and smooth lerp interpolation. |
+| **4 Sync Presets** | **Cinematic**, **Vibrant**, **Hyper** (30 FPS gaming), and **Relax**, plus live sliders for Brightness Cap, Saturation, and Smoothing. |
+| **Manual Bulb Control** | Network auto-discovery, manual IP entry, R/G/B/White connection test, Power On/Off, and 10 instant color presets. |
+| **Background Service** | `mediaProjection` Foreground Service with a persistent **Stop Sync** notification action. |
+
+## How It Works
+
+```
+Screen Frame (MediaProjection)
+   └─▶ VirtualDisplay + ImageReader (32×32 RGBA_8888)
+          └─▶ ColorEngine (Letterbox skip → HSV boost → Lerp)
+                 └─▶ WizUdpClient (UDP :38899) ──▶ Philips WiZ Bulb
+```
+
+## Quick Install
+
+1. Download **`WizScreenSync-PhoneAndGoogleTV.apk`** from the [**Latest Release**](https://github.com/srivastavaranak/WizScreenSync/releases/latest).
+2. Install on your **Android 9+ phone** or sideload onto your **Android TV / Google TV**.
+3. Ensure your device and WiZ bulb are on the **same local Wi-Fi network**.
 
 ## Build from Source
+
+- **Requirements**: Android Studio Ladybug+ · JDK 17 · Android SDK 36
+
 ```bash
+git clone https://github.com/srivastavaranak/WizScreenSync.git
+cd WizScreenSync
 ./gradlew assembleRelease
 ```
-The APK is output to `app/build/outputs/apk/release/app-release.apk`.
+
+The signed APK is generated at `app/build/outputs/apk/release/app-release.apk`.

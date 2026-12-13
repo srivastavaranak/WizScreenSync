@@ -10,7 +10,7 @@
 
 <br/>
 
-<a href="https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://github.com/srivastavaranak/WizScreenSync">
+<a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/srivastavaranak/WizScreenSync">
   <img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="54" />
 </a>
 

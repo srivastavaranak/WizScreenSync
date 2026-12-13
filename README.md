@@ -8,6 +8,12 @@
 [![Platform](https://img.shields.io/badge/Platform-Android%209%2B%20%7C%20Android%20TV-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/srivastavaranak/WizScreenSync)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 
+<br/>
+
+<a href="https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://github.com/srivastavaranak/WizScreenSync">
+  <img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="54" />
+</a>
+
 [Download APK](https://github.com/srivastavaranak/WizScreenSync/releases/latest) · [Features](#features) · [How It Works](#how-it-works) · [Build from Source](#build-from-source)
 
 </div>
@@ -46,11 +52,7 @@ Screen Frame (MediaProjection)
 
 ### Auto-Update with Obtainium
 
-<a href="https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://github.com/srivastavaranak/WizScreenSync">
-  <img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="54" />
-</a>
-
-1. Tap the **Get it on Obtainium** badge above (or open **Obtainium** → **Add App**).
+1. Tap the **Get it on Obtainium** badge at the top (or open **Obtainium** → **Add App**).
 2. Paste `https://github.com/srivastavaranak/WizScreenSync` if prompted, then tap **Add** → **Install**.
 
 ## Build from Source

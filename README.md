@@ -44,6 +44,14 @@ Screen Frame (MediaProjection)
 2. Install on your **Android 9+ phone** or sideload onto your **Android TV / Google TV**.
 3. Ensure your device and WiZ bulb are on the **same local Wi-Fi network**.
 
+### Auto-Update with Obtainium
+
+You can install and automatically receive updates directly from GitHub Releases using [**Obtainium**](https://github.com/ImranR98/Obtainium):
+
+1. Open **Obtainium** → tap **Add App**.
+2. Paste the repository URL: `https://github.com/srivastavaranak/WizScreenSync`
+3. Tap **Add** → **Install**.
+
 ## Build from Source
 
 - **Requirements**: Android Studio Ladybug+ · JDK 17 · Android SDK 36

@@ -46,11 +46,12 @@ Screen Frame (MediaProjection)
 
 ### Auto-Update with Obtainium
 
-You can install and automatically receive updates directly from GitHub Releases using [**Obtainium**](https://github.com/ImranR98/Obtainium):
+<a href="https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://github.com/srivastavaranak/WizScreenSync">
+  <img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="54" />
+</a>
 
-1. Open **Obtainium** → tap **Add App**.
-2. Paste the repository URL: `https://github.com/srivastavaranak/WizScreenSync`
-3. Tap **Add** → **Install**.
+1. Tap the **Get it on Obtainium** badge above (or open **Obtainium** → **Add App**).
+2. Paste `https://github.com/srivastavaranak/WizScreenSync` if prompted, then tap **Add** → **Install**.
 
 ## Build from Source
 
